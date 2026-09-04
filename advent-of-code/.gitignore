@@ -1,0 +1,8 @@
+.ipynb_checkpoints
+.vscode
+__pycache__
+cookies.txt
+*.ipynb
+.pytest_cache
+.hypothesis
+__pycache__
