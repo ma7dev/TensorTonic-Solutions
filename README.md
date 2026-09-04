@@ -11,7 +11,7 @@ need their own repository.
 | --- | --- | ---: |
 | [TensorTonic](https://www.tensortonic.com/) | Machine learning and deep learning from scratch | Coming soon |
 | LeetCode | Data structures and algorithms | Coming soon |
-| Advent of Code | Programming puzzles | To be imported |
+| [Advent of Code](advent-of-code/) | Programming puzzles | 21 days |
 
 ## Structure
 

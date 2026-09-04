@@ -1,16 +1,30 @@
-# AoC Solutions
+# Advent of Code
 
-Here are [sudomaze](https://github.com/sudomaze)'s solutions for [Advent of Code (AoC)](adventofcode.com) problems.
+My Python solutions to [Advent of Code](https://adventofcode.com/).
 
-## To use `dl.sh`
+| Year | Completed days |
+| ---: | --- |
+| 2015 | 1–7 |
+| 2021 | 1–11 |
+| 2022 | 1–3 |
 
-### Setup
+## Running a solution
 
-You will need to use this extension. [Get cookies.txt](https://chrome.google.com/webstore/detail/get-cookiestxt/bgaddhkoddajcdgocldbbfleckgcbcid) to download your cookie session from [adventofcode.com](adventofcode.comv). Then, move to this directory and rename it to `cookies.txt`.
-
-### Usage
+Install the small shared dependency:
 
 ```bash
-# ./dl.sh YEAR DAY
-./dl.sh 2021 7 # to download input.txt for day 7 of 2021
+python -m pip install -r requirements.txt
 ```
+
+Download your personal puzzle input from Advent of Code and save it as
+`input.txt` in the relevant day directory. Then run the solution from that
+directory:
+
+```bash
+cd 2022/3
+python main.py
+```
+
+Puzzle descriptions and input files are intentionally excluded. Advent of
+Code permits sharing solution code but asks repositories not to redistribute
+its puzzle text or inputs.

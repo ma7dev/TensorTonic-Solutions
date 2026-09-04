@@ -1,8 +1,9 @@
-.ipynb_checkpoints
-.vscode
-__pycache__
+.hypothesis/
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+.vscode/
+**/__pycache__/
+**/ex*.txt
+**/input.txt
 cookies.txt
-*.ipynb
-.pytest_cache
-.hypothesis
-__pycache__
